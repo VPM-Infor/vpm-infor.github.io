@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vigano Impianti s.r.l.</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #002244;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+
+    .navbar-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #00aaff;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+      border-radius: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #002244;
+        position: absolute;
+        top: 60px;
+        right: 30px;
+        padding: 15px;
+        border-radius: 5px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    .spacer {
+      height: 70px;
+    }
+
+    .page-title {
+      text-align: center;
+      font-size: 36px;
+      font-weight: bold;
+      margin: 100px 20px 30px;
+      color: #002244;
+    }
+
+    .content {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: white;
+    }
+
+    h2 {
+      color: #003366;
+      margin-top: 40px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    strong {
+      color: #002244;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">Vigano Impianti</div>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="servizi.html">Servizi</a></li>
+        <li><a href="progetti.html">Progetti</a></li>
+        <li><a href="Galleria.html">Galleria Immagini</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="spacer"></div>
+
+  <!-- Titolo -->
+  <div class="page-title">Vigano Impianti s.r.l.</div>
+
+  <!-- Contenuto -->
+  <div class="content">
+    <h2>Chi è la Vigano Impianti s.r.l.?</h2>
+    <p>
+      <strong>Vigano Impianti s.r.l.</strong> è una realtà consolidata nel panorama dell’impiantistica industriale, con oltre trent’anni di esperienza nella progettazione, realizzazione e installazione di sistemi elettrici e di trattamento acque. Fondata da tecnici altamente specializzati, l’azienda ha sviluppato un protocollo operativo rigoroso, orientato alla massima soddisfazione del Cliente e alla qualità del prodotto finale.
+    </p>
+    <p>
+      La nostra attività si articola in diversi settori strategici, tra cui la <strong>costruzione di quadri elettrici</strong>, la <strong>programmazione e assistenza PLC</strong>, e la <strong>realizzazione di impianti per il trattamento delle acque</strong> destinati all’industria e all’agricoltura. Offriamo soluzioni complete, dalla progettazione alla messa in servizio, con un servizio di assistenza tecnica altamente qualificato.
+    </p>
+
+    <h2>Trattamento EDI – Elettrodeionizzazione</h2>
+<p>
+  <strong>Vigano Impianti</strong> progetta e realizza impianti EDI per la produzione di <strong>acqua ultrapura</strong>, destinata a settori industriali ad alta criticità come farmaceutico, elettronico, alimentare e chimico. L’EDI è una tecnologia avanzata che combina i principi dell’<strong>elettrodialisi</strong> e dello <strong>scambio ionico</strong>, eliminando la necessità di rigenerazione chimica.
+</p>
+
+<h3>Come funziona</h3>
+<p>
+  L’<strong>elettrodeionizzazione continua</strong> utilizza una corrente elettrica per rigenerare le resine a scambio ionico all’interno del modulo, permettendo la rimozione costante di ioni disciolti. L’acqua pretrattata (tramite osmosi inversa o demineralizzazione) entra nel modulo EDI, dove viene deionizzata in modo continuo e senza interruzioni.
+</p>
+
+<h3>Vantaggi del sistema EDI</h3>
+<ul>
+  <li>Produzione continua di acqua ultrapura (fino a 0,055 µS/cm)</li>
+  <li>Nessun utilizzo di acidi o basi per la rigenerazione</li>
+  <li>Costi operativi ridotti e maggiore sicurezza</li>
+  <li>Automazione completa e controllo da remoto</li>
+  <li>Compatibilità con impianti esistenti</li>
+  <li>Zero emissioni chimiche e impatto ambientale minimo</li>
+</ul>
+
+<h3>Parametri tecnici</h3>
+<ul>
+  <li>Portata: da 100 a 5000 litri/ora</li>
+  <li>Conduttività in uscita: 0,055–0,09 µS/cm</li>
+  <li>Pressione di esercizio: 2–6 bar</li>
+  <li>Temperatura di lavoro: 5–35°C</li>
+  <li>Alimentazione elettrica: 400V trifase / 24V DC per moduli</li>
+</ul>
+
+<h3>Componenti principali</h3>
+<ul>
+  <li>Moduli EDI in resina e acciaio inox</li>
+  <li>Pompe dosatrici e di ricircolo in AISI316</li>
+  <li>Filtri di sicurezza e pre-filtrazione</li>
+  <li>Quadro elettrico con PLC e HMI</li>
+  <li>Flussimetri, pressostati e sensori di conducibilità</li>
+</ul>
+
+<h3>Applicazioni</h3>
+<ul>
+  <li>Produzione farmaceutica e biotecnologie</li>
+  <li>Laboratori di analisi e camere bianche</li>
+  <li>Industria elettronica e semiconduttori</li>
+  <li>Preparazione soluzioni chimiche e reagenti</li>
+  <li>Trattamento acque di processo per impianti industriali</li>
+</ul>
+
+<h3>Servizi offerti</h3>
+<ul>
+  <li>Progettazione impianti EDI su misura</li>
+  <li>Installazione e avviamento in campo</li>
+  <li>Formazione tecnica per operatori</li>
+  <li>Assistenza post-vendita e manutenzione</li>
+  <li>Telecontrollo e gestione da server dedicato</li>
+</ul>
+
+<p>
+  Con <strong>Vigano Impianti</strong>, il trattamento EDI diventa una soluzione affidabile, sicura e sostenibile per ottenere acqua ultrapura in modo continuo e automatizzato, senza compromessi sulla qualità.
+</p>
+
+    <h2>Impianto di Salamoia Casearia</h2>
+<p>
+  Vigano Impianti progetta e realizza impianti dedicati alla <strong>purificazione e sterilizzazione della salamoia</strong> utilizzata nei processi di salatura dei formaggi, con particolare attenzione alla produzione di Grana Padano, Parmigiano Reggiano e altri formaggi stagionati.
+</p>
+
+<h3>Obiettivo del trattamento</h3>
+<p>
+  L’impianto è finalizzato alla <strong>rimozione selettiva di microrganismi indesiderati</strong> (muffe, lieviti, batteri) presenti nella salamoia, senza alterarne la composizione salina. Questo garantisce una salatura microbiologicamente sicura, riducendo il rischio di contaminazioni e difetti nel prodotto finito.
+</p>
+
+<h3>Processo di ultrafiltrazione</h3>
+<p>
+  Il sistema lavora in continuo, prelevando una quota di salamoia inquinata (fino a <strong>1000 litri/ora</strong>) dalle vasche di salatura. La salamoia viene filtrata attraverso membrane di ultrafiltrazione a spirale avvolta, con <strong>pre-filtrazione da 150 a 100 micron</strong>. Il processo avviene a <strong>bassa temperatura (5–20°C)</strong>, evitando l’uso di calore e preservando le proprietà organolettiche.
+</p>
+<p>
+  Solo una piccola aliquota (<strong>1/100 del volume trattato</strong>) contenente gli inquinanti viene scaricata, mentre la salamoia purificata viene reimmessa nel circuito. Il sistema è progettato per ridurre al minimo gli sprechi e ottimizzare il consumo di salamoia.
+</p>
+
+<h3>Componenti principali</h3>
+<ul>
+  <li>Skid mobile in acciaio inox AISI304/AISI316 con ruote industriali</li>
+  <li>Pompa centrifuga in AISI316, trifase 400V, 3.5 bar, 1.1 kW</li>
+  <li>Pre-filtro a sacco da 50 micron, portata 3 m³/h</li>
+  <li>Membrane sanitarie 6.4” x 38” con superficie filtrante 83.6 m²</li>
+  <li>Vasca di lavoro da 300 litri in acciaio inox</li>
+  <li>Pompa multistadio 4.0 kW, 30 m³/h, pressione 3.5 bar</li>
+  <li>Contenitori inox per membrane, pressione fino a 20 bar</li>
+  <li>9 pneumovalvole inox, flussimetri permeato e concentrato</li>
+  <li>Quadro elettrico centralizzato con PLC, HMI, pressostati digitali</li>
+</ul>
+
+<h3>Materiali e certificazioni</h3>
+<p>
+  Tutti i materiali sono conformi agli <strong>standard alimentari</strong>, con saldature sanitarie eseguite in <strong>atmosfera d’argon</strong>. Il sistema è progettato per essere facilmente sanificabile e resistente alla corrosione salina.
+</p>
+
+<h3>Vantaggi operativi</h3>
+<ul>
+  <li>Abbattimento microbiologico superiore al 99%</li>
+  <li>Conservazione del contenuto salino originale</li>
+  <li>Riduzione dei costi di smaltimento e reintegro</li>
+  <li>Processo continuo e automatizzato</li>
+  <li>Compatibilità con vasche esistenti</li>
+  <li>Manutenzione semplificata e accesso rapido ai componenti</li>
+</ul>
+
+<h3>Applicazioni</h3>
+<p>
+  L’impianto è ideale per caseifici di medie e grandi dimensioni, consorzi di produzione DOP, impianti di salatura multipla e stabilimenti che richiedono <strong>standard igienici elevati</strong>. Può essere integrato con sistemi di monitoraggio remoto e gestione dati per la tracciabilità del processo.
+</p>
+
+<h3>Servizi correlati</h3>
+<ul>
+  <li>Progettazione personalizzata in base al layout del caseificio</li>
+  <li>Installazione e avviamento in loco</li>
+  <li>Formazione del personale operativo</li>
+  <li>Assistenza post-vendita e telecontrollo</li>
+  <li>Manutenzione programmata e fornitura ricambi</li>
+</ul>
+
+<p>
+  Con <strong>Vigano Impianti</strong>, la salatura diventa un processo controllato, sicuro e conforme alle normative igienico-sanitarie, contribuendo alla qualità e alla reputazione del prodotto finale.
+</p>
+
+<h2>Automazione e Controllo</h2>
+<p>
+  <strong>Vigano Impianti</strong> è specializzata nella progettazione e realizzazione di sistemi di automazione industriale per impianti elettrici complessi. I nostri quadri elettrici di comando e controllo sono progettati per garantire massima efficienza, sicurezza operativa e semplicità di gestione.
+</p>
+
+<h3>Hardware e componentistica</h3>
+<p>
+  Utilizziamo componenti di alta qualità e affidabilità, selezionati tra i principali produttori internazionali:
+</p>
+<ul>
+  <li>PLC: Siemens S7-1200/1500, Allen Bradley CompactLogix, ABB AC500</li>
+  <li>HMI: Siemens Comfort Panel, Proface, Weintek</li>
+  <li>Inverter e azionamenti: Danfoss, Schneider, SEW-Eurodrive</li>
+  <li>Sensori e attuatori: IFM, Balluff, SMC, Festo</li>
+  <li>Quadri in AISI304/AISI316 per ambienti alimentari o corrosivi</li>
+  <li>Versioni antideflagranti EEx-d con certificazione ATEX</li>
+</ul>
+
+<h3>Software e programmazione</h3>
+<p>
+  I nostri tecnici sviluppano software di controllo e supervisione in ambienti:
+</p>
+<ul>
+  <li><strong>TIA Portal</strong> per Siemens</li>
+  <li><strong>Studio 5000 / RSLogix</strong> per Allen Bradley</li>
+  <li><strong>CODESYS</strong> per sistemi compatibili</li>
+  <li><strong>WinCC, FactoryTalk View, iFIX</strong> per supervisione SCADA</li>
+</ul>
+<p>
+  Ogni programma è personalizzato in base al processo da gestire, con interfacce grafiche intuitive, gestione allarmi, archiviazione dati e possibilità di aggiornamento remoto.
+</p>
+
+<h3>Tipologie di impianti automatizzati</h3>
+<ul>
+  <li>Impianti di verniciatura con gestione cicli e titolazione automatica</li>
+  <li>Dosaggi chimici con controllo proporzionale e batch</li>
+  <li>Trattamento acque reflue e acque di processo</li>
+  <li>Impianti di osmosi inversa e EDI con monitoraggio continuo</li>
+  <li>Sabbiatura e lavaggio industriale con logiche sequenziali</li>
+  <li>Impianti di produzione alimentare e confezionamento</li>
+  <li>Linee di riempimento, miscelazione e movimentazione</li>
+</ul>
+
+<h3>Funzionalità avanzate</h3>
+<ul>
+  <li>Controllo PID per regolazione precisa di portata, pressione, temperatura</li>
+  <li>Gestione ricette e parametri di processo da HMI</li>
+  <li>Telecontrollo via GPRS, VPN, Modbus TCP/IP, MQTT</li>
+  <li>Notifiche automatiche via email/SMS in caso di allarme</li>
+  <li>Storico eventi e trend grafici esportabili in Excel/PDF</li>
+  <li>Integrazione con sistemi ERP e MES</li>
+</ul>
+
+<h3>Servizi offerti</h3>
+<ul>
+  <li>Progettazione elettrica con CAD e simulazione funzionale</li>
+  <li>Costruzione quadri elettrici in officina certificata</li>
+  <li>Installazione e cablaggio in campo</li>
+  <li>Avviamento impianti e formazione del personale</li>
+  <li>Manutenzione programmata e assistenza post-vendita</li>
+  <li>Contratti di teleassistenza e gestione remota</li>
+</ul>
+
+<h3>Integrazione digitale</h3>
+<p>
+  I nostri impianti sono predisposti per l’<strong>Industria 4.0</strong>, con possibilità di connessione a cloud, server dedicati e dashboard web per il monitoraggio da smartphone, tablet o PC. Offriamo soluzioni scalabili, pronte per l’espansione futura e compatibili con le più recenti tecnologie IoT.
+</p>
+
+<p>
+  Scegliere <strong>Vigano Impianti</strong> significa affidarsi a un partner esperto, capace di trasformare ogni esigenza produttiva in un sistema automatizzato efficiente, sicuro e intelligente.
+</p>
+
+<h2>Sanitizer for Water</h2>
+<p>
+  Il nostro <strong>Sanitizer for Water</strong> è un dispositivo automatico per la sanitizzazione delle stazioni di filtrazione, in grado di abbattere il 99,99% dei batteri e virus presenti nelle acque potabili. Il sistema è compatibile con impianti esistenti e può essere integrato facilmente in linee già operative, senza modifiche strutturali.
+</p>
+<p>
+  L’apparecchiatura è progettata per garantire la massima igiene nei processi di trattamento acqua, evitando la proliferazione di microrganismi patogeni. È particolarmente indicata per impianti destinati al settore alimentare, farmaceutico e agricolo, dove la qualità microbiologica dell’acqua è essenziale.
+</p>
+<p>
+  Il <strong>Sanitizer for Water</strong> è dotato di:
+</p>
+<ul>
+  <li>Display digitale per la visualizzazione delle fasi di sanitizzazione</li>
+  <li>Controllo automatico dell’iniezione del prodotto sanificante e del risciacquo</li>
+  <li>Collegamento remoto via internet per monitoraggio e gestione da server dedicato</li>
+  <li>Archivio digitale delle attività svolte e delle anomalie rilevate</li>
+</ul>
+<p>
+  Il prodotto di iniezione è di nostra formulazione, testato da primarie società del settore food, ed è in grado di garantire la sterilizzazione delle stazioni di dosaggio, filtri a carbone, filtri a sabbia e linee complete. La sua efficacia è comprovata da test microbiologici e da impianti già operativi in Italia e all’estero.
+</p>
+<p>
+  Grazie alla sua modularità e alla gestione automatizzata, il sistema rappresenta una soluzione affidabile, sicura e tecnologicamente avanzata per la protezione microbiologica degli impianti di trattamento acqua.
+</p>

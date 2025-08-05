@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contatti – Vigano Impianti</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f7fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    }
+
+    h1, h2, h3 {
+      color: #005a8d;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #005a8d;
+      padding-bottom: 10px;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    form textarea {
+      resize: vertical;
+      height: 120px;
+    }
+
+    .full-width {
+      grid-column: 1 / 3;
+    }
+
+    button {
+      grid-column: 1 / 3;
+      padding: 12px;
+      background-color: #005a8d;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0077b6;
+    }
+
+    .map-section {
+      margin-bottom: 40px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      form {
+        grid-template-columns: 1fr;
+      }
+
+      .full-width, button {
+        grid-column: 1 / 2;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Contatti</h1>
+    <div class="contact-info">
+      <p><strong>Email:</strong> pietros.vigano12@gmail.com</p>
+      <p><strong>Telefono:</strong> +39 031 1234567</p>
+      <p><strong>Sede Legale:</strong> Via Vandelli n.20, 22100 Como (CO)</p>
+      <p><strong>Laboratorio Tecnico:</strong> Via Fiume n.5, 22037 Ponte Lambro (CO)</p>
+    </div>
+
+    <h2>Richiedi un Preventivo</h2>
+    <form action="https://formspree.io/f/xjkoargp" method="POST">
+      <div>
+        <label for="nome">Nome e Cognome</label>
+        <input type="text" id="nome" name="nome" required />
+      </div>
+      <div>
+        <label for="azienda">Azienda</label>
+        <input type="text" id="azienda" name="azienda" />
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="telefono">Telefono</label>
+        <input type="tel" id="telefono" name="telefono" />
+      </div>
+      <div class="full-width">
+        <label for="impianto">Tipo di Impianto</label>
+        <select id="impianto" name="impianto" required>
+          <option value="" disabled selected>Seleziona...</option>
+          <option>Impianto per verniciatura</option>
+          <option>Dosaggio chimico</option>
+          <option>Controllo acque reflue</option>
+          <option>Titolazione bagni</option>
+          <option>Acqua demineralizzata</option>
+          <option>Osmosi inversa</option>
+          <option>EDI – Elettrodeionizzazione</option>
+          <option>Impianto di processo</option>
+          <option>Impianto automatico</option>
+          <option>Sabbiatura</option>
+          <option>Altro</option>
+        </select>
+      </div>
+      <div class="full-width">
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" placeholder="Descrivi la tua richiesta..." required></textarea>
+      </div>
+      <button type="submit">Invia Richiesta</button>
+    </form>
+
+    <h2>Dove Siamo</h2>
+    <div class="map-section">
+      <h3>Sede Legale – Como</h3>
+      <iframe
+        src="https://www.google.com/maps?q=Via+Vandelli+20,+Como,+Italia&output=embed"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="map-section">
+      <h3>Laboratorio Tecnico – Ponte Lambro</h3>
+      <iframe
+        src="https://www.google.com/maps?q=Via+Fiume+5,+Ponte+Lambro,+Italia&output=embed"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</body>
+</html>
